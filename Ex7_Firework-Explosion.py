@@ -1,6 +1,12 @@
 import turtle as t
 import random
 
+
+tim = t.Turtle()
+tim.speed('fastest')
+t.bgcolor("black")
+t.colormode(255)
+
 def random_color():
     r = random.randint(0, 255)
     g = random.randint(0, 255)
@@ -14,11 +20,19 @@ def random_position():
     tim.goto(x, y)
 
 
+def color_rocket():
+    tim.color(random_color())
+    tim.left(90)
+    tim.forward(100)
+    tim.penup()
+    tim.forward(10)
+    tim.pendown()
+    tim.dot(5)
+
+color_rocket()
 
 
-tim = t.Turtle()
-tim.speed('fastest')
-t.bgcolor("black")
+
 
 
 
