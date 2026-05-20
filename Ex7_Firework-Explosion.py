@@ -7,6 +7,7 @@ tim.speed('fastest')
 t.bgcolor("black")
 t.colormode(255)
 
+
 def random_color():
     r = random.randint(0, 255)
     g = random.randint(0, 255)
@@ -33,7 +34,7 @@ def color_rocket():
 
 
 def color_explosion():
-    for _ in range(25):
+    for _ in range(15):
 
         tim.setheading(random.randint(0, 360))
         move = random.randint(20, 60)
