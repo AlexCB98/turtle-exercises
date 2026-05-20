@@ -15,25 +15,42 @@ def random_color():
     return r, g, b
 
 def random_position():
+    tim.penup()
     x = random.randint(-300, 300)
     y = random.randint(-250, 250)
     tim.goto(x, y)
+    tim.setheading(90)
+    tim.pendown()
 
 
 def color_rocket():
-    tim.color(random_color())
-    tim.left(90)
+    tim.color('gold')
     tim.forward(100)
     tim.penup()
     tim.forward(10)
     tim.pendown()
-    tim.dot(5)
-
-color_rocket()
+    tim.dot(5, random_color())
 
 
+def color_explosion():
+    for _ in range(25):
+
+        tim.setheading(random.randint(0, 360))
+        move = random.randint(20, 60)
+
+        tim.color(random_color())
+        tim.forward(move)
+        tim.dot(5, random_color())
+
+        tim.penup()
+        tim.backward(move)
+        tim.pendown()
 
 
+for _ in range(15):
+    random_position()
+    color_rocket()
+    color_explosion()
 
 
 
